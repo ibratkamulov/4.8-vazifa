@@ -1,0 +1,23 @@
+[
+    {
+        "id": "abd7abd5-a84b-49f4-8ccd-e2f3dbef4c9a",
+        "username": "Ibrat1018",
+        "email": "ibratkamulov@gmail.com",
+        "role": "admin",
+        "password": "$2b$08$CRUP4UMc.5Ksn9d.FCn29Oy/nsS77jBKPRFHVjvDl/LB9bqMjpcXG"
+    },
+    {
+        "id": "19d7c989-5348-4055-a935-5ae495b57cc6",
+        "username": "ibrat1026",
+        "email": "ibrat1026@gmail.com",
+        "role": "superadmin",
+        "password": "$2b$08$MzYs5g3C9B/8J3xdEPJ5VeMz2BP/aeNANynUorEs8D4X9wzpsvmxm"
+    },
+    {
+        "id": "01074664-b66b-4cd3-88c6-4585f7ce4a89",
+        "username": "fozil34",
+        "email": "fozil34@gmail.com",
+        "role": "user",
+        "password": "$2b$08$GW0rAORRzlC/MvHw1tc3ZeFn3WYWSBaUY0h9kEtonxMBALXEN7e1G"
+    }
+]
